@@ -313,9 +313,57 @@ td.msg{max-width:26em}
   .stack td.num{text-align:start}
   .bar{grid-template-columns:5.5em minmax(0,1fr) 4.5em}
 }
+
+/* ---------- 開場信封（點封蠟 Open 開啟，同時開始播音樂） ---------- */
+.env{position:fixed;inset:0;z-index:100;background:var(--paper) var(--grain);display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer;transition:opacity .7s ease,visibility .7s;-webkit-tap-highlight-color:transparent}
+.env.gone{opacity:0;visibility:hidden}
+/* 同一張信封照片用 clip-path 切成三層：信封內裡（深綠）＋卡片＋信封本體（上方挖掉 V 形），最上面是可翻開的封口蓋 */
+.env-box{position:relative;width:min(88vw,440px);aspect-ratio:786/560;container-type:inline-size;perspective:1100px;filter:drop-shadow(0 14px 22px rgba(40,45,25,.28))}
+.env-in{position:absolute;inset:0;z-index:0;clip-path:polygon(4% 3.6%,96% 3.6%,51.4% 70%);background:linear-gradient(rgba(20,25,10,.55),rgba(20,25,10,.15) 55%,rgba(20,25,10,.35)),url(images/envelope.png) center/100% 100%;filter:brightness(.62) saturate(.9)}
+.env-card{position:absolute;z-index:1;left:9%;right:9%;top:5%;bottom:12%;background:var(--card) var(--grain);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 4cqw;font-family:var(--script);color:var(--olive-d);line-height:1;text-align:center;box-shadow:inset 0 0 0 6px var(--card),inset 0 0 0 7px var(--sage);transition:transform .8s cubic-bezier(.2,.7,.2,1) .6s}
+.env-bodywrap{position:absolute;inset:0;z-index:2;filter:drop-shadow(0 -2px 3px rgba(25,30,12,.45))}
+.env-body{position:absolute;inset:0;width:100%;height:100%;clip-path:polygon(0 2.6%,1.8% 3.9%,51.4% 71.4%,98.2% 3.9%,100% 2.6%,100% 100%,0 100%)}
+.env-flap{position:absolute;inset:0;z-index:3;transform-origin:50% 2.6%;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.45,.05,.3,1),z-index 0s .35s}
+.env-face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;clip-path:polygon(0 2.6%,100% 2.6%,98.2% 3.9%,51.4% 71.4%,1.8% 3.9%)}
+.env-face img{display:block;width:100%;height:100%}
+.env-face.back{transform:rotateX(180deg);clip-path:polygon(0 97.4%,100% 97.4%,98.2% 96.1%,51.4% 28.6%,1.8% 96.1%)}
+.env-face.back img{filter:brightness(.86) saturate(.95);transform:scaleY(-1)}
+.env-face.back::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(25,30,12,.45),rgba(25,30,12,0) 35%)}
+.env-card .w1{font-size:12.6cqw}
+.env-card .w2{font-size:15.6cqw;margin-top:.5cqw;white-space:nowrap}
+.env-mono{position:absolute;left:50.5%;top:44.5%;transform:translate(-50%,-50%);font-family:var(--script);color:#EEEBD9;line-height:.8;text-shadow:0 1px 1px rgba(40,45,25,.35);pointer-events:none}
+.env-mono b{display:block;font-weight:400;font-size:10.5cqw}
+.env-mono b+b{margin:-3.2cqw 0 0 4.2cqw}
+.env:focus-visible{outline:none}
+/* 花體字還沒下載完前先藏起來，避免先顯示替代字體再跳成花體 */
+.env-mono,.env-card span{opacity:0;transition:opacity .4s}
+.fonts-ok .env-mono,.fonts-ok .env-card span{opacity:1}
+.env.open .env-flap{transform:rotateX(180deg);z-index:0}
+.env.open .env-card{transform:translateY(-72%)}
+@media (prefers-reduced-motion:reduce){.env,.env-flap,.env-card{transition:opacity .3s}}
 </style>
 </head>
 <body>
+<!-- ============ 開場信封：第一次打開時出現，點一下打開信封並開始播音樂 ============ -->
+<div class="env" id="env" role="button" tabindex="0" aria-label="打開喜帖">
+  <!-- 信封：Mu 提供的參考照片去背；原本的別人姓名縮寫已用同款布紋蓋掉，改放 M&E -->
+  <div class="env-box">
+    <div class="env-in"></div>
+    <div class="env-card"><span class="w1">Welcome to</span><span class="w2">Our Wedding</span></div>
+    <div class="env-bodywrap"><img class="env-body" src="images/envelope.png" alt=""></div>
+    <div class="env-flap">
+      <div class="env-face"><img src="images/envelope.png" alt=""><span class="env-mono" aria-hidden="true"><b>M</b><b>E</b></span></div>
+      <div class="env-face back"><img src="images/envelope.png" alt=""></div>
+    </div>
+  </div>
+</div>
+<script>
+  /* 同一次瀏覽已開過信封、或是新人進後台（#admin），就不再顯示 */
+  (function(){var e=document.getElementById("env"),seen=false;try{seen=sessionStorage.getItem("env-opened")==="1"}catch(x){}
+   if(seen||location.hash==="#admin"){e.remove()}else{document.documentElement.style.overflow="hidden"}
+   var ok=function(){document.documentElement.classList.add("fonts-ok")};
+   if(document.fonts&&document.fonts.load){Promise.race([document.fonts.load("400 40px \"Pinyon Script\""),new Promise(function(r){setTimeout(r,2500)})]).then(ok,ok)}else{ok()}})();
+</script>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
@@ -1019,6 +1067,25 @@ if (mine && mine.name) showThanks(mine, true);
   btn.addEventListener("click",e=>{e.stopPropagation();if(au.paused){userOff=false;play()}else{userOff=true;au.pause()}});
   const first=()=>{if(!userOff&&au.paused&&!started)play();["click","touchend","keydown"].forEach(t=>removeEventListener(t,first,true))};
   ["click","touchend","keydown"].forEach(t=>addEventListener(t,first,true));
+}
+
+/* ===== 開場信封 ===== */
+{
+  const env=document.getElementById("env");
+  if(env){
+    const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+    let opened=false;
+    const open=()=>{ if(opened)return; opened=true;
+      /* 音樂：這次點擊會被上面「第一次點畫面就播放」的監聽一起接到，從 0:20 開始播 */
+      env.classList.add("open");
+      try{sessionStorage.setItem("env-opened","1")}catch(e){}
+      setTimeout(()=>{env.classList.add("gone");document.documentElement.style.overflow="";
+        setTimeout(()=>env.remove(),750)}, reduce?150:2800);
+    };
+    env.addEventListener("click",open);
+    env.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();open()}});
+    env.focus({preventScroll:true});
+  }
 }
 </script>
 </body>
