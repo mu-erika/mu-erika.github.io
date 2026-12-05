@@ -1,0 +1,1025 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mu & Erika 婚禮</title>
+<meta name="description" content="李牧哲 & 徐乙芹 婚禮邀請｜2027.02.20 台北翡麗詩莊園 綠蒂廳">
+<meta property="og:title" content="Mu & Erika｜2027.02.20 婚禮邀請">
+<meta property="og:image" content="images/cover.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Noto+Serif+TC:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 永恆、安靜、典雅；奶油白手工棉紙 + 森林綠絲帶 + 黑色花體字
+   IDEA: 一套凸版印刷的紙本喜帖，一頁一張卡：婚紗照封面 → 名字卡 → 日曆卡 → 邀請卡 → 交通卡 → 回函
+   PICTURE: 第 1 頁全版婚紗照；第 2 頁 Pinyon Script 花體 Mu／Erika 交錯（同拱門背板）＋兩張小時候照片；第 3 頁橄欖綠日曆，20 號圈起
+   COLOUR+TYPE: 棉紙白 #F7F3EA、橄欖綠 #5B6640、鼠尾草 #A4AE8C、墨黑 #23221E；Pinyon Script／Cormorant Garamond／Noto Serif TC
+   LAYOUT: 每頁至少一個螢幕高、內容置中；桌機邀請頁照片與卡片並排，手機堆疊 */
+:root{
+  color-scheme:light;
+  --paper:#F7F3EA; --paper2:#EFEADD; --card:#FCFAF5;
+  --olive:#5B6640; --olive-d:#424B2D; --sage:#A4AE8C; --sage-l:#E5E8DA;
+  --ink:#23221E; --muted:#6C685D; --line:#DDD6C5; --gold:#A08A5C;
+  --script:"Pinyon Script","Snell Roundhand",cursive;
+  --en:"Cormorant Garamond","Times New Roman",serif;
+  --zh:"Noto Serif TC","Songti TC","PMingLiU",serif;
+  --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .42 0 0 0 0 .39 0 0 0 0 .3 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:60px}
+body{margin:0;background:var(--paper) var(--grain);color:var(--ink);font:16px/1.8 var(--zh);overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+h2,h3{font-weight:600;margin:0}
+img{display:block;max-width:100%}
+.page{min-height:100svh;padding:clamp(64px,9vw,110px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center;position:relative}
+.paper{background:var(--paper) var(--grain)}
+.wrap{max-width:1080px;margin:0 auto;width:100%}
+.eyebrow{font-family:var(--en);font-style:italic;font-size:21px;color:var(--olive);line-height:1.2;display:block}
+.sec-title{text-align:center;margin-bottom:clamp(26px,4vw,42px)}
+.sec-title h2{font-size:clamp(26px,4vw,32px);letter-spacing:.16em;margin-top:6px;line-height:1.4}
+.sprig{display:block;width:120px;height:20px;margin:14px auto 0}
+
+/* header：封面上透明白字，離開封面後變紙色 */
+header{position:fixed;inset:0 0 auto;z-index:20;transition:background .35s,color .35s,border-color .35s;color:#fff;border-bottom:1px solid transparent}
+header.solid{background:rgba(247,243,234,.93);backdrop-filter:blur(8px);color:var(--ink);border-color:var(--line)}
+header .in{max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:12px;padding:6px max(4vw,16px)}
+.mono{font-family:var(--script);font-size:32px;line-height:1;text-decoration:none;flex:none;padding:6px 0}
+nav{display:flex;gap:2px;margin-left:auto}
+nav a{flex:none;text-decoration:none;font-size:15px;padding:10px 12px;border-radius:99px;opacity:.85}
+nav a:hover,nav a:focus-visible{opacity:1;background:rgba(255,255,255,.14)}
+header.solid nav a:hover{background:var(--paper2)}
+nav a.cta{opacity:1;border:1px solid currentColor;padding:9px 18px}
+header.solid nav a.cta{background:var(--olive);border-color:var(--olive);color:#fff}
+
+/* 1. 封面婚紗照 */
+.cover{height:100svh;min-height:560px;position:relative;overflow:hidden;background:#1d1b17;color:#fff}
+.cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+.cover::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,18,14,.45) 0%,rgba(20,18,14,0) 22%,rgba(20,18,14,0) 52%,rgba(20,18,14,.78) 100%)}
+.cover .txt{position:absolute;left:0;right:0;bottom:clamp(36px,7vh,80px);z-index:1;text-align:center;padding:0 16px}
+.cover h1{font-family:var(--script);font-weight:400;font-size:clamp(64px,15vw,120px);line-height:1;margin:0;text-shadow:0 2px 24px rgba(0,0,0,.35)}
+.cover p{margin:14px 0 0;font-family:var(--en);font-size:clamp(18px,4.4vw,22px);letter-spacing:.32em;font-weight:500}
+.cover small{display:block;font-family:var(--zh);font-size:14px;letter-spacing:.2em;opacity:.85;margin-top:4px}
+.cue{display:block;width:1px;height:42px;margin:22px auto 0;background:linear-gradient(#fff,rgba(255,255,255,0));animation:cue 2.4s ease-in-out infinite}
+@keyframes cue{0%,100%{transform:scaleY(.4);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}}
+
+/* 2. 名字頁 */
+.names{text-align:center}
+.mono-big{font-family:var(--script);font-weight:400;color:var(--ink);line-height:.9;margin:8px auto 0;width:min(560px,100%);font-size:clamp(84px,22vw,150px)}
+.mono-big span{display:block}
+.mono-big .a{text-align:left;padding-left:12%}
+.mono-big .b{text-align:right;padding-right:6%;margin-top:-.12em}
+.zh-names{margin:18px 0 0;font-size:clamp(17px,4.4vw,20px);letter-spacing:.34em}
+.zh-names b{font-family:var(--script);font-weight:400;font-size:1.5em;letter-spacing:0;color:var(--olive);padding:0 .3em;vertical-align:-.08em}
+.kids{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:clamp(10px,3vw,28px);align-items:center;max-width:620px;margin:clamp(30px,5vw,48px) auto 0}
+.kid{margin:0}
+.kid .fr{position:relative;padding:8px;border:1px solid var(--sage);border-radius:999px 999px 10px 10px;background:var(--card)}
+.kid img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:999px 999px 6px 6px;filter:saturate(.82) contrast(.96)}
+.kid.mu img{object-position:50% 8%}
+.kid.erika img{object-position:50% 16%}
+.kid figcaption{margin-top:12px;line-height:1.3}
+.kid figcaption span{display:block;font-family:var(--script);font-size:clamp(28px,6vw,36px)}
+.kid figcaption small{font-size:14px;letter-spacing:.22em;color:var(--muted)}
+.letter{max-width:30em;margin:0 auto;font-size:clamp(17px,2.6vw,20px);line-height:2.3;letter-spacing:.14em}
+.names .zh-names{margin-top:clamp(22px,4vw,32px)}
+.amp{font-family:var(--script);font-size:clamp(40px,9vw,64px);color:var(--olive);line-height:1}
+
+/* 3. 日曆頁：Save the Date */
+.cal-page{background:var(--card) var(--grain);text-align:center}
+.std{font-family:var(--script);font-weight:400;color:var(--olive);font-size:clamp(70px,17vw,112px);line-height:.82;margin:0 auto;width:min(420px,100%)}
+.std span{display:block}
+.std .s1{text-align:left;padding-left:8%}
+.std .s2{font-size:.55em;line-height:1.1;padding-left:6%}
+.std .s3{text-align:right;padding-right:6%}
+.cal{max-width:460px;margin:clamp(30px,5vw,44px) auto 0}
+.cal-head{display:flex;justify-content:space-between;align-items:baseline;padding:0 8px 12px;font-family:var(--en);color:var(--ink)}
+.cal-head .y{font-size:30px}
+.cal-head .m{font-size:clamp(48px,12vw,58px);line-height:1}
+.cal-head .m small{font-family:var(--zh);font-size:22px;margin-left:2px}
+.cal-head i{font-style:normal;color:var(--muted);font-size:.6em;padding:0 6px}
+.wkbar{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));background:var(--olive);color:#fff;border-radius:99px;padding:8px 0;font-family:var(--en);font-weight:600;font-size:clamp(15px,3.8vw,18px);box-shadow:0 6px 14px -8px rgba(66,75,45,.6)}
+.cal-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));row-gap:6px;margin-top:10px}
+.cal-grid .wd{font-size:14px;color:var(--muted);height:34px;display:grid;place-items:center}
+.cal-grid .d{font-family:var(--en);font-size:clamp(18px,4.6vw,21px);height:46px;display:grid;place-items:center;font-variant-numeric:lining-nums tabular-nums;position:relative}
+.cal-grid .d.on{color:#fff;font-weight:600;isolation:isolate}
+.cal-grid .d.on svg{position:absolute;width:48px;height:44px;left:50%;top:50%;transform:translate(-50%,-46%);z-index:-1;fill:var(--olive);filter:drop-shadow(0 3px 4px rgba(66,75,45,.35))}
+.when{margin:30px 0 0;font-size:17px;letter-spacing:.14em;line-height:2}
+.when b{font-weight:600;color:var(--olive)}
+.cd{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;max-width:360px;margin:24px auto 0}
+.cd div{border-top:1px solid var(--line);padding-top:8px}
+.cd b{display:block;font-family:var(--en);font-weight:400;font-size:clamp(30px,7vw,38px);line-height:1.1;font-variant-numeric:lining-nums tabular-nums}
+.cd span{font-size:13px;letter-spacing:.2em;color:var(--muted)}
+.cd-done{margin:24px 0 0;font-size:18px;color:var(--olive)}
+
+/* 4. 邀請函頁 */
+.inv-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,56px);align-items:center}
+.photo{margin:0;background:var(--card);padding:10px;box-shadow:0 24px 50px -32px rgba(60,50,30,.5)}
+.photo img{width:100%;aspect-ratio:2/3;object-fit:cover;object-position:50% 30%}
+.card{background:var(--card) var(--grain);padding:clamp(18px,3vw,28px) clamp(22px,5vw,56px) clamp(36px,5vw,52px);text-align:center;position:relative;box-shadow:0 24px 50px -32px rgba(60,50,30,.5)}
+.card::before{content:"";position:absolute;inset:12px;border:1px solid var(--line);pointer-events:none}
+.card::after{content:"";position:absolute;inset:17px;border:1px solid var(--line);opacity:.6;pointer-events:none}
+.bowbox{--cp:clamp(22px,5vw,56px);position:relative;container-type:inline-size;margin:-4% calc(-1*var(--cp)) 0}
+.bowbox>img{display:block;width:100%;height:auto}
+.bowin{position:absolute;left:24%;right:18%;top:51%;bottom:3%;display:flex;flex-direction:column;justify-content:center;text-align:center}
+.card .bowin .mono-s{font-size:8.4cqw}
+.card .bowin .inv-body{font-size:3.65cqw;line-height:1.95;letter-spacing:.04em;margin:2.5cqw 0 0;white-space:nowrap}
+.card .bowin .inv-body strong{font-size:1.1em;letter-spacing:.08em}
+@supports not (container-type:inline-size){.card .bowin .inv-body{font-size:13px}.card .bowin .mono-s{font-size:32px}}
+.mus{margin-left:8px;width:40px;height:40px;flex:none;border-radius:50%;border:1px solid currentColor;background:transparent;color:inherit;font-size:18px;line-height:1;cursor:pointer;display:grid;place-items:center}
+.mus[hidden]{display:none}
+.mus.on{animation:spin 6s linear infinite}
+header.solid .mus.on{background:var(--olive);border-color:var(--olive);color:#fff}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.mus.on{animation:none}}
+.card .mono-s{font-family:var(--script);font-size:46px;line-height:1;color:var(--ink);margin:0}
+.inv-body{font-size:clamp(16px,2.2vw,18px);line-height:2.3;letter-spacing:.12em;margin:20px 0 0}
+.inv-body strong{font-size:1.15em;font-weight:600;letter-spacing:.18em}
+.nw{white-space:nowrap}
+.inv-en{font-family:var(--en);font-style:italic;font-size:18px;line-height:1.6;color:var(--muted);margin:22px auto 0;max-width:28em}
+.parents{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:28px 0 0;padding-top:24px;border-top:1px solid var(--line)}
+.parents dt{font-size:14px;color:var(--muted);letter-spacing:.2em}
+.parents dd{margin:4px 0 0;font-size:18px;letter-spacing:.22em}
+.bowtxt{margin:20px 0 0;letter-spacing:.5em;color:var(--olive)}
+.at{margin:16px 0 0;color:var(--muted);font-size:15px;letter-spacing:.1em}
+
+/* 5. 流程＋交通 */
+.hd{text-align:center}
+.hd h2{font-family:var(--en);font-weight:600;font-size:clamp(30px,5.4vw,38px);color:var(--olive);letter-spacing:.06em;line-height:1.2}
+.hd p{margin:8px 0 0;font-family:var(--en);font-size:clamp(18px,4.4vw,22px);letter-spacing:.06em}
+.flow{list-style:none;margin:clamp(24px,4vw,36px) auto clamp(44px,6vw,64px);padding:0;max-width:540px;width:100%}
+.flow li{display:grid;grid-template-columns:minmax(0,1fr) var(--cw) minmax(0,1fr);align-items:center;height:160px;position:relative}
+.flow{--cw:clamp(90px,22vw,120px);position:relative;padding:60px 0 !important}
+.flow .spine{position:absolute;top:0;bottom:0;left:50%;width:var(--cw);height:100%;transform:translateX(-50%);overflow:visible;pointer-events:none}
+.flow .spine path{fill:none;stroke:var(--ink);stroke-width:1.4}
+.flow .ln{position:relative;height:100%}
+.flow .ln i{position:absolute;top:50%;width:13px;height:13px;border-radius:50%;background:var(--olive);transform:translate(-50%,-50%);box-shadow:0 0 0 4px var(--paper2)}
+.flow .r .ln i{left:77.5%}
+.flow .l .ln i{left:22.5%}
+.flow .txt{font-size:clamp(16px,4vw,19px);letter-spacing:.08em;line-height:1.35}
+.flow .txt time{font-family:var(--en);font-weight:600;font-size:1.25em;letter-spacing:0;font-variant-numeric:lining-nums}
+.flow .txt span{display:block;font-family:var(--en);font-size:1.1em;color:var(--muted);letter-spacing:.02em}
+.flow .r .txt{text-align:right;padding-right:6px}
+.flow .l .txt{text-align:left;padding-left:6px}
+.flow .ic{display:grid;place-items:center}
+.flow .ic img{display:block;height:auto}
+.vgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,40px);align-items:start}
+.vinfo h3{font-size:clamp(22px,3.2vw,28px);letter-spacing:.14em}
+.vinfo address{font-style:normal;margin:12px 0 0;font-size:17px}
+.vinfo address span{white-space:nowrap}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 6px}
+.note{font-size:14px;color:var(--muted);margin:0}
+details{border-top:1px solid var(--line);padding:2px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;min-height:48px;display:flex;align-items:center;font-weight:600;letter-spacing:.12em;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";margin-left:auto;font-family:var(--en);font-size:26px;color:var(--olive)}
+details[open] summary::after{content:"–"}
+details ul{margin:0 0 14px;padding-left:1.2em}
+.mapbox{background:var(--card);padding:14px;box-shadow:0 24px 50px -32px rgba(60,50,30,.45)}
+.mapbox svg{display:block;width:100%;height:auto}
+.mapbox p{margin:8px 0 0;font-size:13px;color:var(--muted)}
+
+/* Tips */
+.tips .wrap{max-width:680px}
+.tips-t{font-family:var(--script);font-weight:400;font-size:clamp(76px,18vw,110px);line-height:1;color:var(--olive);margin:0 0 clamp(20px,4vw,34px);padding-left:4%}
+.tips ul{list-style:none;margin:0;padding:0;display:grid;gap:clamp(22px,4vw,30px)}
+.tips li{position:relative;padding-left:30px}
+.tips li::before{content:"❥";position:absolute;left:0;top:.1em;color:var(--olive);font-size:18px}
+.tips li p{margin:0;font-size:clamp(16px,2.4vw,18px);line-height:1.9;letter-spacing:.1em}
+.tips li .en-t{font-family:var(--en);font-size:clamp(16px,2.3vw,18px);line-height:1.6;letter-spacing:.04em;color:var(--muted);margin-top:4px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 24px;border-radius:99px;border:1px solid var(--olive);
+  background:var(--olive);color:#fff;font:600 16px/1 var(--zh);letter-spacing:.1em;text-decoration:none;cursor:pointer;transition:background .2s}
+.btn:hover{background:var(--olive-d)}
+.btn.ghost{background:transparent;color:var(--olive)}
+.btn.ghost:hover{background:var(--sage-l)}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,.chip input:focus-visible+span,.opt input:focus-visible+span,.step button:focus-visible,nav a:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+
+/* 6. RSVP */
+.rsvp{background:var(--sage-l) var(--grain)}
+.deadline{text-align:center;margin:-16px 0 28px;color:var(--muted)}
+.deadline b{color:var(--olive-d);white-space:nowrap}
+.form-card{max-width:620px;margin:0 auto;width:100%;background:var(--card);padding:clamp(26px,5vw,48px);box-shadow:0 24px 50px -32px rgba(60,50,30,.45)}
+.f{margin:0 0 24px;border:0;padding:0}
+.f>label,.f>legend,.lbl{display:block;font-weight:600;letter-spacing:.08em;margin:0 0 8px;padding:0}
+.req{color:var(--olive);white-space:nowrap}
+.hint{font-weight:400;font-size:14px;color:var(--muted);letter-spacing:0}
+input[type=text],input[type=password],select,textarea{width:100%;font:16px/1.5 var(--zh);color:var(--ink);background:#fff;border:1px solid #D3CCBA;border-radius:10px;padding:11px 14px;min-height:48px}
+textarea{resize:vertical;min-height:104px}
+select{appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%235B6640' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 16px center;padding-right:40px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip,.opt{position:relative;cursor:pointer}
+.chip input,.opt input{position:absolute;opacity:0;width:1px;height:1px}
+.chip span{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid #D3CCBA;border-radius:99px;background:#fff;transition:.15s}
+.chip input:checked+span{background:var(--olive);border-color:var(--olive);color:#fff}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.opt span{display:block;height:100%;padding:14px 16px;border:1px solid #D3CCBA;border-radius:12px;background:#fff;line-height:1.5}
+.opt span b{display:block;font-size:17px}
+.opt span small{color:var(--muted);font-size:14px}
+.opt input:checked+span{border-color:var(--olive);background:#F1F3EA;box-shadow:inset 0 0 0 1px var(--olive)}
+.row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.step{display:inline-flex;align-items:center;border:1px solid #D3CCBA;border-radius:99px;background:#fff}
+.step button{width:46px;height:46px;border:0;background:none;font:22px/1 var(--en);color:var(--olive);cursor:pointer;border-radius:99px}
+.step button:disabled{color:#CFC9BB;cursor:default}
+.step output{min-width:36px;text-align:center;font:600 20px/1 var(--en)}
+.err{color:#9A3A2E;font-size:14px;margin:6px 0 0}
+.err:empty{display:none}
+#attendBlock[hidden]{display:none}
+.submit{display:flex;justify-content:center;margin-top:8px}
+.submit .btn{min-width:220px;min-height:52px;font-size:17px}
+.thanks{text-align:center}
+.thanks .mono-s{font-family:var(--script);font-size:54px;line-height:1;margin:0 0 6px;color:var(--olive)}
+.thanks h3{font-size:clamp(22px,4vw,26px);letter-spacing:.1em}
+.thanks p{color:var(--muted);margin:10px 0 0}
+.thanks .acts{justify-content:center}
+.linkbtn{background:none;border:0;color:var(--muted);text-decoration:underline;font:15px var(--zh);cursor:pointer;min-height:44px;padding:0 8px}
+
+/* footer */
+footer{text-align:center;padding:56px 16px 36px;background:var(--olive-d) var(--grain);color:#EDEBDD}
+footer .m{font-family:var(--script);font-size:52px;line-height:1;display:block}
+footer p{margin:10px 0 0;font-size:14px;letter-spacing:.16em;opacity:.8}
+.heart{margin-top:14px;width:44px;height:44px;border:0;background:none;cursor:pointer;color:rgba(237,235,221,.45);border-radius:99px}
+.heart:hover{color:#EDEBDD}
+
+/* admin */
+.admin{position:fixed;inset:0;z-index:40;background:var(--paper);overflow:auto}
+.admin[hidden]{display:none}
+.admin .top{position:sticky;top:0;background:rgba(247,243,234,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:2}
+.admin .top .in{max-width:1180px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:10px max(4vw,16px)}
+.admin h2{font-size:20px;letter-spacing:.1em;margin-right:auto}
+.admin .body{max-width:1180px;margin:0 auto;padding:24px max(4vw,16px) 60px}
+.mode{font-size:14px;color:var(--muted);margin:0 0 18px}
+.kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.kpi span{font-size:14px;color:var(--muted)}
+.kpi b{display:block;font:600 clamp(32px,5vw,44px)/1.1 var(--en);font-variant-numeric:lining-nums tabular-nums;margin-top:4px}
+.kpi b small{font-size:16px;font-family:var(--zh);font-weight:400;color:var(--muted);margin-left:4px}
+.kpi.main{background:var(--olive);border-color:var(--olive);color:#fff}
+.kpi.main span,.kpi.main b small{color:#E0E5D2}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-top:16px}
+.panel h3{font-size:17px;letter-spacing:.08em;margin-bottom:12px}
+.bars{display:grid;gap:10px}
+.bar{display:grid;grid-template-columns:6.5em minmax(0,1fr) 5em;gap:10px;align-items:center;font-size:15px}
+.bar .tr{height:12px;background:var(--paper2);border-radius:99px;overflow:hidden}
+.bar .tr i{display:block;height:100%;background:var(--sage);border-radius:99px}
+.bar .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}
+.tools input{max-width:280px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;font-size:14px;color:var(--muted);white-space:nowrap}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+td.msg{max-width:26em}
+.tag{display:inline-block;font-size:13px;padding:2px 10px;border-radius:99px;white-space:nowrap}
+.tag.y{background:#E4E9D8;color:#3C4628}.tag.n{background:#EDE8DC;color:#6C685D}.tag.v{background:#F1F3EA;color:var(--olive-d);border:1px solid var(--sage)}
+.del{border:0;background:none;color:var(--muted);cursor:pointer;min-height:36px;font:14px var(--zh);text-decoration:underline}
+.empty{text-align:center;color:var(--muted);padding:36px 12px}
+.btn.sm{min-height:40px;padding:0 16px;font-size:15px}
+.scroll{overflow-x:auto}
+
+/* modal + toast */
+.modal{position:fixed;inset:0;z-index:60;background:rgba(35,34,30,.5);display:grid;place-items:center;padding:16px}
+.modal[hidden]{display:none}
+.modal .box{background:var(--card);border-radius:16px;padding:28px;width:min(400px,100%);text-align:center;box-shadow:0 30px 70px -20px rgba(0,0,0,.4)}
+.modal h3{font-size:20px;letter-spacing:.1em}
+.modal p{color:var(--muted);margin:8px 0 18px}
+.modal input{text-align:center;letter-spacing:.5em;font-size:20px}
+.modal .acts{justify-content:center}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:70;background:var(--ink);color:#fff;padding:12px 20px;border-radius:99px;font-size:15px;max-width:calc(100vw - 32px);text-align:center}
+.toast[hidden]{display:none}
+
+/* motion */
+.rv{opacity:0;transform:translateY(18px);transition:opacity 1s ease,transform 1s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.cue{animation:none}html{scroll-behavior:auto}}
+
+@media (max-width:860px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.kpi.main{grid-column:1/-1}.two{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:760px){.vgrid,.inv-grid{grid-template-columns:minmax(0,1fr)}.photo{max-width:420px;margin:0 auto 20px}}
+@media (max-width:600px){
+  nav a:not(.cta){display:none}
+  .opts,.row2{grid-template-columns:minmax(0,1fr)}
+  .parents{grid-template-columns:minmax(0,1fr)}
+  .inv-body{letter-spacing:.06em;font-size:16px}
+  .inv-body strong{letter-spacing:.1em}
+  .zh-names{letter-spacing:.2em}
+  table{font-size:14px}
+  .stack thead{display:none}
+  .stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}
+  .stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em;text-align:start}
+  .stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;color:var(--muted);font-size:13px}
+  .stack td:empty{display:none}
+  .stack td.num{text-align:start}
+  .bar{grid-template-columns:5.5em minmax(0,1fr) 4.5em}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <!-- 細枝葉裝飾 -->
+    <g id="sprig">
+      <path d="M8 10H112" stroke="#A4AE8C" stroke-width=".8"/>
+      <g fill="#7E8A61"><ellipse cx="38" cy="6" rx="6" ry="2.4" transform="rotate(-25 38 6)"/><ellipse cx="50" cy="14" rx="6" ry="2.4" transform="rotate(25 50 14)"/><ellipse cx="70" cy="6" rx="6" ry="2.4" transform="rotate(25 70 6)"/><ellipse cx="82" cy="14" rx="6" ry="2.4" transform="rotate(-25 82 14)"/></g>
+      <circle cx="60" cy="10" r="3.4" fill="#FCFAF5" stroke="#A4AE8C" stroke-width=".8"/>
+    </g>
+  </defs>
+</svg>
+
+<header id="hdr">
+  <div class="in">
+    <a class="mono" href="#top" aria-label="回到頂端">M&amp;E</a>
+    <nav aria-label="主選單">
+      <a href="#invitation">邀請函</a>
+      <a href="#venue">交通資訊</a>
+      <a class="cta" href="#rsvp">回覆出席</a>
+    </nav>
+    <button class="mus" id="musBtn" type="button" aria-label="播放背景音樂" aria-pressed="false" hidden>♪</button>
+  </div>
+</header>
+<!-- 背景音樂：Mu 提供的 MP3，從 0:20 播到結束；瀏覽器不允許自動播放，所以在賓客第一次點畫面時開始 -->
+<audio id="bgm" src="audio/perfect.mp3" preload="metadata"></audio>
+
+<!-- ============ 第 1 頁：婚紗照封面 ============ -->
+<section class="cover" id="top">
+  <img src="images/cover.jpg" alt="李牧哲與徐乙芹的婚紗照" fetchpriority="high">
+  <div class="txt">
+    <h1>Mu &amp; Erika</h1>
+    <p>2027 . 02 . 20<small>台北翡麗詩莊園 綠蒂廳</small></p>
+    <span class="cue" aria-hidden="true"></span>
+  </div>
+</section>
+
+<!-- ============ 第 2 頁：名字＋小時候照片 ============ -->
+<section class="page paper names">
+  <div class="wrap">
+    <p class="letter rv">當你收到這封喜帖時，<br>我們的婚禮已經在倒數計時啦～<br>誠邀你來見證我們的愛情<br><br>人生有三萬多天，<br>很開心這一天，<br>你專門為我們而來</p>
+    <div class="kids rv">
+      <figure class="kid mu"><div class="fr"><img src="images/mu-kid.jpg" alt="新郎李牧哲小時候" loading="lazy"></div><figcaption><span>Mu</span><small>李牧哲</small></figcaption></figure>
+      <span class="amp" aria-hidden="true">&amp;</span>
+      <figure class="kid erika"><div class="fr"><img src="images/erika-kid.jpg" alt="新娘徐乙芹小時候" loading="lazy"></div><figcaption><span>Erika</span><small>徐乙芹</small></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 第 3 頁：日曆 ============ -->
+<section class="page cal-page" id="date">
+  <div class="wrap">
+    <h2 class="std rv" aria-label="Save the Date"><span class="s1">Save</span><span class="s2">the</span><span class="s3">Date</span></h2>
+    <div class="cal rv">
+      <div class="cal-head" aria-hidden="true"><span class="y"><i>‹</i>2027</span><span class="m">2<small>月</small><i>›</i></span></div>
+      <div class="wkbar" aria-hidden="true"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div>
+      <div class="cal-grid" id="calGrid" role="grid" aria-label="2027 年 2 月月曆，20 日為婚禮日"></div>
+    </div>
+    <p class="when rv">2027 年 2 月 20 日 星期六<br><b>11:00</b> 賓客簽到　<b>12:00</b> 午宴開始</p>
+    <div class="cd rv" id="cd" aria-live="polite">
+      <div><b id="cdD">--</b><span>天</span></div>
+      <div><b id="cdH">--</b><span>時</span></div>
+      <div><b id="cdM">--</b><span>分</span></div>
+      <div><b id="cdS">--</b><span>秒</span></div>
+    </div>
+    <p class="cd-done" id="cdDone" hidden></p>
+  </div>
+</section>
+
+<!-- ============ 第 4 頁：正式邀請函 ============ -->
+<section class="page paper" id="invitation">
+  <div class="wrap inv-grid">
+    <figure class="photo rv"><img src="images/veil.jpg" alt="新人於頭紗下相視而笑" loading="lazy"></figure>
+    <div class="card rv">
+      <!-- 蝴蝶結：Mu 提供的線稿蝴蝶結（已去浮水印），線條改成橄欖綠；邀請文字放在兩條緞帶中間 -->
+      <div class="bowbox">
+        <img src="images/bow-line.png" alt="" aria-hidden="true">
+        <div class="bowin">
+          <p class="mono-s">Mu &amp; Erika</p>
+          <p class="inv-body">
+            謹詹於 中華民國一一六年<br>
+            二月二十日（六）中午十二時<br>
+            為 <strong>李牧哲</strong> 先生 與 <strong>徐乙芹</strong> 小姐<br>
+            舉行結婚典禮 敬備喜筵<br>
+            恭請 闔第光臨
+          </p>
+        </div>
+      </div>
+      <p class="inv-en">Together with their families, Mu Lee &amp; Erika Hsu request the pleasure of your company at the celebration of their marriage.</p>
+      <dl class="parents">
+        <div><dt>男方家長</dt><dd>李誌明　陳美之</dd></div>
+        <div><dt>女方家長</dt><dd>徐明志　陳凱英</dd></div>
+      </dl>
+      <p class="bowtxt">敬　邀</p>
+      <p class="at">席設：台北翡麗詩莊園 綠蒂廳</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 第 5 頁：流程＋交通 ============ -->
+<section class="page" id="venue" style="background:var(--paper2) var(--grain)">
+  <div class="hd rv"><h2>Wedding Date:</h2><p>2027/02/20｜Saturday 星期六</p></div>
+  <ol class="flow rv" aria-label="婚禮流程">
+    <!-- 一條連續的 S 形曲線貫穿四個時段（頭尾各留一段延伸）；圖示取自 Mu 提供的參考圖原圖 -->
+    <svg class="spine" viewBox="0 0 120 760" preserveAspectRatio="none" aria-hidden="true"><path d="M14 2C18 20 34 40 60 60C104 94 104 186 60 220C16 254 16 346 60 380C104 414 104 506 60 540C16 574 16 666 60 700C86 720 100 740 106 758" vector-effect="non-scaling-stroke"/></svg>
+    <li class="r">
+      <div class="txt"><time datetime="2027-02-20T11:00+08:00">11:00</time> 賓客簽到<span>Reception</span></div>
+      <div class="ln"><i></i></div>
+      <div class="ic"><img src="images/ic-music.png" alt="" style="width:clamp(56px,15vw,78px)"></div>
+    </li>
+    <li class="l">
+      <div class="ic"><img src="images/ic-chair.png" alt="" style="width:clamp(40px,11vw,56px)"></div>
+      <div class="ln"><i></i></div>
+      <div class="txt"><time datetime="2027-02-20T11:30+08:00">11:30</time> 雞尾酒<span>Cocktail</span></div>
+    </li>
+    <li class="r">
+      <div class="txt"><time datetime="2027-02-20T12:00+08:00">12:00</time> 午宴開始<span>Luncheon</span></div>
+      <div class="ln"><i></i></div>
+      <div class="ic"><img src="images/ic-couple.png" alt="" style="width:clamp(56px,15vw,76px)"></div>
+    </li>
+    <li class="l">
+      <div class="ic"><img src="images/ic-glasses.png" alt="" style="width:clamp(42px,11vw,56px)"></div>
+      <div class="ln"><i></i></div>
+      <div class="txt"><time datetime="2027-02-20T15:00+08:00">15:00</time> 送客<span>See You</span></div>
+    </li>
+  </ol>
+  <div class="hd rv"><h2>Wedding Venue:</h2><p>台北翡麗詩莊園｜綠蒂廳</p></div>
+  <div class="wrap vgrid">
+    <div class="vinfo rv">
+      <address><span>台北市松山區</span><span>敦化北路 232 號</span><br>電話 <span>(02) 6617-9888</span></address>
+      <div class="acts">
+        <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E6%95%A6%E5%8C%96%E5%8C%97%E8%B7%AF232%E8%99%9F">Google Maps 導航</a>
+        <a class="btn ghost" href="tel:+886266179888">撥打電話</a>
+      </div>
+      <p class="note">場地電話：(02) 6617-9888</p>
+      <div style="margin-top:18px">
+        <details open><summary>捷運</summary><ul><li>文湖線 <b>松山機場站</b> 3 號出口</li><li>文湖線 <b>中山國中站</b></li></ul></details>
+        <details><summary>公車</summary><ul><li><b>民生敦化站</b> 下車</li><li><b>長庚醫院站</b> 下車</li></ul></details>
+        <details><summary>開車與停車</summary><ul><li>莊園提供<b>代客泊車 NT$200／次</b>，數量有限，停滿為止</li><li>周邊停車場：民權東路四段、民生東路三段一帶（見地圖 P）</li><li>建議多加利用大眾運輸</li></ul></details>
+      </div>
+    </div>
+    <div class="mapbox rv">
+      <svg viewBox="0 0 420 300" role="img" aria-label="翡麗詩莊園位置示意圖：位於敦化北路西側，介於民權東路四段與民生東路三段之間">
+        <rect width="420" height="300" fill="#FCFAF5"/>
+        <g stroke="#E6E0D1" stroke-width="2" fill="none"><path d="M50 120H210M120 50V250M190 50L250 250M50 190L180 150"/></g>
+        <g stroke="#CFC7B4" stroke-width="7" stroke-linecap="round" fill="none"><path d="M30 50H400M30 250H400M50 28V280"/></g>
+        <path d="M300 285L346 25" stroke="#C3BCA6" stroke-width="16" stroke-linecap="round"/>
+        <path d="M300 285L346 25" stroke="#FCFAF5" stroke-width="1.5" stroke-dasharray="6 6"/>
+        <g font-family="Noto Serif TC,serif" font-size="13" fill="#6C685D">
+          <text x="140" y="40" text-anchor="middle">民權東路四段</text>
+          <text x="140" y="273" text-anchor="middle">民生東路三段</text>
+          <text transform="translate(38 165) rotate(-90)" text-anchor="middle">復興北路</text>
+          <text transform="translate(350 168) rotate(-80)" text-anchor="middle" font-weight="600">敦化北路</text>
+        </g>
+        <g font-family="Noto Serif TC,serif" font-size="12" fill="#424B2D" font-weight="600">
+          <rect x="356" y="62" width="58" height="34" rx="6" fill="#E5E8DA"/><text x="385" y="76" text-anchor="middle">捷運</text><text x="385" y="91" text-anchor="middle">松山機場</text>
+          <rect x="62" y="80" width="68" height="22" rx="6" fill="#E5E8DA"/><text x="96" y="95" text-anchor="middle">中山國中站</text>
+          <rect x="356" y="214" width="58" height="22" rx="6" fill="#E5E8DA"/><text x="385" y="229" text-anchor="middle">小巨蛋</text>
+        </g>
+        <g font-family="Cormorant Garamond,serif" font-size="13" font-weight="600" fill="#fff">
+          <circle cx="160" cy="88" r="10" fill="#A08A5C"/><text x="160" y="92.5" text-anchor="middle">P</text>
+          <circle cx="262" cy="96" r="10" fill="#A08A5C"/><text x="262" y="100.5" text-anchor="middle">P</text>
+          <circle cx="226" cy="268" r="10" fill="#A08A5C"/><text x="226" y="272.5" text-anchor="middle">P</text>
+        </g>
+        <rect x="134" y="160" width="100" height="24" rx="5" fill="#FCFAF5" stroke="#DDD6C5"/>
+        <text x="184" y="177" text-anchor="middle" font-family="Noto Serif TC,serif" font-size="13" font-weight="600" fill="#23221E">翡麗詩莊園</text>
+        <!-- 噴水池插畫：Mu 提供的素材（Marcén Studio），去背為透明 PNG -->
+        <image href="images/fountain.png" x="238" y="122" width="72" height="76"/>
+      </svg>
+      <p>示意圖、非實際比例｜參考場地地圖卡繪製</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Tips ============ -->
+<section class="page paper tips" id="tips">
+  <div class="wrap">
+    <h2 class="tips-t rv">Tips</h2>
+    <ul class="rv">
+      <li><p>當天如果看到新娘哭到很醜，請幫她看看妝有沒有花掉，因為她真的很愛哭……</p><p class="en-t">If you see the bride crying and looking a little messy that day, please help check if her makeup is smudged… she really loves to cry!</p></li>
+      <li><p>吃不夠、喝不夠，可以吃隔壁桌的、喝隔壁桌的。</p><p class="en-t">If there's not enough to eat or drink, feel free to help yourself to the next table's! Just kidding :)</p></li>
+      <li><p>歡迎大家盡情拍照留念，現場照片記得多傳給我們一份，讓我們從你的視角重溫這天最棒的回憶！</p><p class="en-t">Snap away and share your photos with us—we'd love to relive our big day through your lens!</p></li>
+      <li><p>請帶著最棒的心情與好胃口準時赴約，並盡情用掌聲和歡呼聲淹沒我們！</p><p class="en-t">Bring your best mood and a hearty appetite, and get ready to shower us with your loudest cheers and applause!</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ 第 6 頁：RSVP ============ -->
+<section class="page rsvp" id="rsvp">
+  <div class="sec-title rv"><span class="eyebrow">Kindly reply</span><h2>出席回覆</h2></div>
+  <p class="deadline">請於 <b>2027 年 1 月 3 日</b> 前回覆，方便我們安排座位與餐點</p>
+  <div class="form-card rv">
+    <form id="form" novalidate>
+      <div class="f">
+        <label for="name">賓客姓名 <span class="req">*</span></label>
+        <input type="text" id="name" autocomplete="name" placeholder="請填寫全名，攜伴可填代表人">
+        <p class="err" id="eName"></p>
+      </div>
+      <fieldset class="f">
+        <legend>與新人關係 <span class="req">*</span></legend>
+        <div class="chips">
+          <label class="chip"><input type="radio" name="rel" value="男方親友"><span>男方親友</span></label>
+          <label class="chip"><input type="radio" name="rel" value="女方親友"><span>女方親友</span></label>
+          <label class="chip"><input type="radio" name="rel" value="共同朋友"><span>共同朋友</span></label>
+          <label class="chip"><input type="radio" name="rel" value="同事"><span>同事</span></label>
+        </div>
+        <p class="err" id="eRel"></p>
+      </fieldset>
+      <fieldset class="f">
+        <legend>出席意願 <span class="req">*</span></legend>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="att" value="yes"><span><b>準時出席</b><small>2/20 見！</small></span></label>
+          <label class="opt"><input type="radio" name="att" value="no"><span><b>無法到場</b><small>送上祝福給新人</small></span></label>
+        </div>
+        <p class="err" id="eAtt"></p>
+      </fieldset>
+
+      <div id="attendBlock" hidden>
+        <div class="row2">
+          <div class="f">
+            <label for="guests">出席總人數 <span class="hint">（含大人與小孩）</span></label>
+            <select id="guests"></select>
+          </div>
+          <div class="f">
+            <span class="lbl" id="kidsL">兒童座椅 <span class="hint">（0–5 張）</span></span>
+            <div class="step" role="group" aria-labelledby="kidsL">
+              <button type="button" data-d="-1" aria-label="減少兒童座椅">−</button><output id="kidsO">0</output><button type="button" data-d="1" aria-label="增加兒童座椅">+</button>
+            </div>
+          </div>
+        </div>
+        <fieldset class="f">
+          <legend>餐點 <span class="req">*</span> <span class="hint">（同行者同一種）</span></legend>
+          <div class="opts">
+            <label class="opt"><input type="radio" name="meal" value="葷食"><span><b>葷食</b><small>一般喜宴菜色</small></span></label>
+            <label class="opt"><input type="radio" name="meal" value="素食"><span><b>素食</b><small>全部改為素食</small></span></label>
+          </div>
+          <p class="err" id="eMeal"></p>
+        </fieldset>
+      </div>
+
+      <div class="f">
+        <label for="msg">給新人的祝福 <span class="hint">（選填）</span></label>
+        <textarea id="msg" rows="4" placeholder="想對 Mu 和 Erika 說的話…"></textarea>
+      </div>
+      <p class="err" id="eForm" style="text-align:center"></p>
+      <div class="submit"><button class="btn" type="submit" id="send">送出回覆</button></div>
+    </form>
+
+    <div class="thanks" id="thanks" hidden>
+      <p class="mono-s">Thank you</p>
+      <h3 id="tTitle"></h3>
+      <p id="tText"></p>
+      <div class="acts" id="tActs">
+        <a class="btn" id="gcal" target="_blank" rel="noopener">加入 Google 日曆</a>
+        <button class="btn ghost" type="button" id="ics">下載 iPhone／Outlook 行事曆</button>
+      </div>
+      <button class="linkbtn" type="button" id="edit">修改我的回覆</button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span class="m">Mu &amp; Erika</span>
+  <p>2027 . 02 . 20・台北翡麗詩莊園</p>
+  <button class="heart" id="openAdmin" type="button" aria-label="新人管理後台"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.3 3 4.5 6.7 4.5c2.2 0 3.6 1.3 4.3 2.5.7-1.2 2.1-2.5 4.3-2.5 3.7 0 5.8 3.8 4.3 7.2C19.5 16.4 12 21 12 21Z" fill="currentColor"/></svg></button>
+</footer>
+
+<!-- ============ 新人管理後台 ============ -->
+<div class="admin" id="admin" hidden>
+  <div class="top"><div class="in">
+    <h2>新人管理後台</h2>
+    <button class="btn sm" type="button" id="csv">匯出 CSV</button>
+    <button class="btn sm ghost" type="button" id="copyCsv">複製 CSV</button>
+    <button class="btn sm ghost" type="button" id="closeAdmin">返回喜帖</button>
+  </div></div>
+  <div class="body">
+    <p class="mode" id="mode"></p>
+    <div class="kpis">
+      <div class="kpi main"><span>總出席人數</span><b id="kPeople">0<small>人</small></b></div>
+      <div class="kpi"><span>已回覆</span><b id="kReplies">0<small>組</small></b></div>
+      <div class="kpi"><span>無法到場</span><b id="kNo">0<small>組</small></b></div>
+      <div class="kpi"><span>素食</span><b id="kVeg">0<small>人</small></b></div>
+      <div class="kpi"><span>兒童椅</span><b id="kKids">0<small>張</small></b></div>
+    </div>
+    <div class="two">
+      <div class="panel"><h3>出席人數 × 關係</h3><div class="bars" id="bars"></div></div>
+      <div class="panel"><h3>餐點</h3><div class="bars" id="meals"></div></div>
+    </div>
+    <div class="panel">
+      <h3>賓客名單明細</h3>
+      <div class="tools">
+        <input type="text" id="q" placeholder="搜尋姓名、祝福…" aria-label="搜尋賓客">
+        <button class="btn sm ghost" type="button" id="demo">載入示範資料</button>
+        <button class="btn sm ghost" type="button" id="clear">清除全部資料</button>
+      </div>
+      <div class="scroll">
+        <table class="stack">
+          <thead><tr><th>回覆時間</th><th>姓名</th><th>關係</th><th>出席</th><th class="num">人數</th><th class="num">兒童椅</th><th>餐點</th><th>祝福留言</th><th></th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+      <div class="empty" id="empty" hidden>還沒有任何回覆。可以先按「載入示範資料」看看效果。</div>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="modal" hidden role="dialog" aria-modal="true" aria-labelledby="mTitle">
+  <div class="box">
+    <h3 id="mTitle"></h3>
+    <p id="mText"></p>
+    <input type="password" id="mInput" inputmode="numeric" autocomplete="off" aria-label="管理密碼" style="margin-bottom:8px">
+    <p class="err" id="mErr"></p>
+    <div class="acts"><button class="btn ghost sm" type="button" id="mNo">取消</button><button class="btn sm" type="button" id="mYes">確定</button></div>
+  </div>
+</div>
+<div class="toast" id="toast" hidden role="status"></div>
+
+<script>
+{
+/* =====================================================================
+   設定區：上線前只需要改這裡
+   ---------------------------------------------------------------------
+   GAS_URL  ：Google Apps Script「網頁應用程式」網址（https://script.google.com/macros/s/xxxx/exec）
+              留空 = 預覽模式，資料只存在這台裝置的瀏覽器（localStorage），不會傳給新人
+              填入 = 正式模式，表單送出會寫入你的 Google 試算表，後台也會從試算表讀資料
+   ADMIN_PIN：後台密碼。前端程式碼看得到，只是「擋路人」；
+              真正的保護在 GAS 端（doGet 會比對 ADMIN_KEY，名單只回傳給有密碼的人）
+   ===================================================================== */
+const CONFIG = {
+  GAS_URL: 'https://script.google.com/macros/s/AKfycbyWORGMb60IkyWl9T0-4LToO5Ykg98PnDBIeY01X24iVaeDFVbJw44GEt26JTPibk9L/exec',
+  ADMIN_PIN: '0916',
+  EVENT_START: '2027-02-20T12:00:00+08:00',   // 倒數目標：開席時間
+  CAL_START: '20270220T030000Z',              // 11:00 台灣時間 (UTC+8)
+  CAL_END: '20270220T070000Z',                // 15:00 台灣時間（散席時間為預估，可自行調整）
+  LOCATION: '台北翡麗詩莊園 綠蒂廳, 台北市松山區敦化北路232號'
+};
+
+/* ---------- 小工具 ---------- */
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pad = n => String(n).padStart(2, '0');
+const store = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} }
+};
+let toastT;
+function toast(msg) { const t = $('toast'); t.textContent = msg; t.hidden = false; clearTimeout(toastT); toastT = setTimeout(() => t.hidden = true, 3200); }
+
+/* ---------- Header：封面上透明，往下捲變紙色 ---------- */
+const hdrIO = new IntersectionObserver(([e]) => $('hdr').classList.toggle('solid', !e.isIntersecting), { rootMargin: '-60px 0px 0px 0px' });
+hdrIO.observe($('top'));
+
+/* ---------- 月曆（2027 年 2 月，週一開始） ---------- */
+{
+  const first = new Date(2027, 1, 1).getDay();           // 0=日
+  const lead = (first + 6) % 7;                          // 週一為第一欄
+  const days = new Date(2027, 2, 0).getDate();
+  const wd = ['一', '二', '三', '四', '五', '六', '日'].map(w => `<div class="wd" role="columnheader">${w}</div>`).join('');
+  const blanks = '<div></div>'.repeat(lead);
+  const ds = Array.from({ length: days }, (_, i) => i + 1)
+    .map(d => d === 20
+      ? `<div class="d on" aria-label="2 月 20 日 婚禮"><svg viewBox="0 0 24 22" aria-hidden="true"><path d="M12 21.5C5.2 16.2 1 12.3 1 7.4A5.6 5.6 0 0 1 12 4.6a5.6 5.6 0 0 1 11 2.8c0 4.9-4.2 8.8-11 14.1Z"/></svg>20</div>`
+      : `<div class="d">${d}</div>`).join('');
+  $('calGrid').innerHTML = wd + blanks + ds;
+}
+
+/* ---------- 倒數計時 ---------- */
+const target = new Date(CONFIG.EVENT_START).getTime();
+function tick() {
+  const ms = target - Date.now();
+  if (ms <= 0) {
+    $('cd').hidden = true; const d = $('cdDone'); d.hidden = false;
+    d.textContent = ms > -6 * 3600e3 ? '婚禮進行中，謝謝你的到來！' : '謝謝每一位到場與遠方祝福的你';
+    return;
+  }
+  const s = Math.floor(ms / 1000);
+  $('cdD').textContent = Math.floor(s / 86400);
+  $('cdH').textContent = pad(Math.floor(s % 86400 / 3600));
+  $('cdM').textContent = pad(Math.floor(s % 3600 / 60));
+  $('cdS').textContent = pad(s % 60);
+}
+tick(); const cdTimer = setInterval(tick, 1000);
+
+/* ---------- 捲動淡入 ---------- */
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .1 });
+document.querySelectorAll('.rv').forEach(el => io.observe(el));
+
+/* =====================================================================
+   資料層
+   - 預覽模式：存在 localStorage 'rsvp-list'
+   - 正式模式：POST 到 GAS。用 Content-Type: text/plain 是刻意的——
+     這樣瀏覽器不會先送 CORS preflight（GAS 不支援 OPTIONS），
+     GAS 端用 JSON.parse(e.postData.contents) 一樣讀得到。
+     若遇到跨網域讀不到回應，可改成 fetch(url, {method:'POST', mode:'no-cors', body})，
+     代價是前端無法確認寫入成功。
+   - 資料欄位：id, ts, name, relation, attend(yes/no), guests, kids, meal(葷食/素食), message
+   ===================================================================== */
+let list = store.get('rsvp-list', []);
+const saveLocal = () => store.set('rsvp-list', list);
+
+async function saveRecord(rec) {
+  const i = list.findIndex(r => r.id === rec.id);
+  if (i >= 0) list[i] = rec; else list.push(rec);
+  saveLocal();
+  store.set('rsvp-mine', rec);
+  if (CONFIG.GAS_URL) {
+    const res = await fetch(CONFIG.GAS_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify({ action: 'upsert', record: rec })
+    });
+    const out = await res.json();
+    if (!out.ok) throw new Error(out.error || 'GAS error');
+  }
+}
+
+async function loadAll() {
+  if (!CONFIG.GAS_URL) return list;
+  // 正式模式：從試算表讀回全部回覆（GAS 的 doGet 需比對 key）
+  const res = await fetch(CONFIG.GAS_URL + '?action=list&key=' + encodeURIComponent(CONFIG.ADMIN_PIN));
+  const out = await res.json();
+  if (!out.ok) throw new Error(out.error || 'GAS error');
+  return out.rows;
+}
+
+async function deleteRecord(id) {
+  list = list.filter(r => r.id !== id); saveLocal();
+  if (CONFIG.GAS_URL) {
+    await fetch(CONFIG.GAS_URL, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify({ action: 'delete', id, key: CONFIG.ADMIN_PIN }) });
+  }
+}
+
+/* ---------- 表單 ---------- */
+const form = $('form');
+let kids = 0;
+$('guests').innerHTML = Array.from({ length: 10 }, (_, i) => `<option value="${i + 1}">${i + 1} 人</option>`).join('');
+const radio = n => (form.querySelector(`input[name="${n}"]:checked`) || {}).value || '';
+const guests = () => +$('guests').value || 1;
+
+function renderKids() {
+  const max = Math.min(5, guests());
+  kids = Math.max(0, Math.min(kids, max));
+  $('kidsO').textContent = kids;
+  const g = form.querySelector('.step');
+  g.querySelector('[data-d="-1"]').disabled = kids <= 0;
+  g.querySelector('[data-d="1"]').disabled = kids >= max;
+}
+form.querySelector('.step').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  kids += +b.dataset.d; renderKids();
+});
+$('guests').addEventListener('change', renderKids);
+
+function syncAttend() {
+  // 選「無法到場」→ 隱藏人數、兒童椅、餐點
+  $('attendBlock').hidden = radio('att') !== 'yes';
+}
+form.querySelectorAll('input[name="att"]').forEach(r => r.addEventListener('change', syncAttend));
+
+let editingId = null;
+function collect() {
+  const yes = radio('att') === 'yes';
+  const mine = store.get('rsvp-mine', null);
+  return {
+    id: editingId || (mine && mine.id) || ('r' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6)),
+    ts: new Date().toISOString(),
+    name: $('name').value.trim(),
+    relation: radio('rel'),
+    attend: radio('att'),
+    guests: yes ? guests() : 0,
+    kids: yes ? kids : 0,
+    meal: yes ? radio('meal') : '',
+    message: $('msg').value.trim()
+  };
+}
+
+function validate(r) {
+  const e = { eName: '', eRel: '', eAtt: '', eMeal: '', eForm: '' };
+  if (!r.name) e.eName = '請填寫姓名';
+  if (!r.relation) e.eRel = '請選擇與新人的關係';
+  if (!r.attend) e.eAtt = '請選擇是否出席';
+  if (r.attend === 'yes' && !r.meal) e.eMeal = '請選擇葷食或素食';
+  let bad = false;
+  for (const k in e) { $(k).textContent = e[k]; if (e[k]) bad = true; }
+  if (bad) { const first = Object.keys(e).find(k => e[k]); $(first).scrollIntoView({ block: 'center' }); }
+  return !bad;
+}
+
+form.addEventListener('submit', async e => {
+  e.preventDefault();
+  const r = collect();
+  if (!validate(r)) return;
+  const btn = $('send'); btn.disabled = true; btn.textContent = '送出中…';
+  try {
+    await saveRecord(r);
+    editingId = null;
+    showThanks(r);
+  } catch (err) {
+    $('eForm').textContent = '送出失敗，請稍後再試一次，或直接傳訊息告訴新人。';
+  } finally {
+    btn.disabled = false; btn.textContent = '送出回覆';
+  }
+});
+
+/* ---------- 感謝畫面 + 加入行事曆 ---------- */
+const calText = '李牧哲 & 徐乙芹 婚宴';
+const calDetails = '11:00 賓客簽到／11:30 雞尾酒／12:00 午宴開始／15:00 送客\n地點：台北翡麗詩莊園 綠蒂廳\n地址：台北市松山區敦化北路232號';
+$('gcal').href = 'https://calendar.google.com/calendar/render?action=TEMPLATE'
+  + '&text=' + encodeURIComponent(calText)
+  + '&dates=' + CONFIG.CAL_START + '/' + CONFIG.CAL_END
+  + '&details=' + encodeURIComponent(calDetails)
+  + '&location=' + encodeURIComponent(CONFIG.LOCATION)
+  + '&ctz=Asia/Taipei';
+
+function showThanks(r, quiet) {
+  form.hidden = true; $('thanks').hidden = false;
+  const yes = r.attend === 'yes';
+  $('tTitle').textContent = `謝謝你，${r.name}`;
+  $('tText').textContent = yes
+    ? `已為你登記 ${r.guests} 位（${r.meal}），2 月 20 日中午 11:00 莊園見！別忘了把日子存進行事曆。`
+    : '收到你的祝福了，我們會好好收著這份心意。改天再約你吃飯！';
+  $('tActs').hidden = !yes;
+  if (!quiet) $('thanks').scrollIntoView({ block: 'center', behavior: 'smooth' });
+}
+
+$('ics').addEventListener('click', () => {
+  const ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//MuErika//Wedding//ZH', 'BEGIN:VEVENT',
+    'UID:mu-erika-20270220@wedding', 'DTSTAMP:' + new Date().toISOString().replace(/[-:]/g, '').slice(0, 15) + 'Z',
+    'DTSTART:' + CONFIG.CAL_START, 'DTEND:' + CONFIG.CAL_END, 'SUMMARY:' + calText,
+    'LOCATION:' + CONFIG.LOCATION.replace(/,/g, '\\,'), 'DESCRIPTION:' + calDetails.replace(/\n/g, '\\n'),
+    'BEGIN:VALARM', 'TRIGGER:-P1D', 'ACTION:DISPLAY', 'DESCRIPTION:明天是 Mu & Erika 的婚宴', 'END:VALARM',
+    'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
+  download('Mu-Erika-Wedding.ics', ics, 'text/calendar');
+});
+
+$('edit').addEventListener('click', () => {
+  const r = store.get('rsvp-mine', null);
+  $('thanks').hidden = true; form.hidden = false;
+  if (!r) return;
+  editingId = r.id;
+  $('name').value = r.name;
+  form.querySelectorAll('input[name="rel"]').forEach(c => c.checked = c.value === r.relation);
+  form.querySelectorAll('input[name="att"]').forEach(c => c.checked = c.value === r.attend);
+  if (r.attend === 'yes') {
+    $('guests').value = r.guests; kids = r.kids;
+    form.querySelectorAll('input[name="meal"]').forEach(c => c.checked = c.value === r.meal);
+  }
+  $('msg').value = r.message || '';
+  syncAttend(); renderKids();
+  form.scrollIntoView({ block: 'start', behavior: 'smooth' });
+});
+
+function download(name, text, type) {
+  try {
+    const url = URL.createObjectURL(new Blob([text], { type: type + ';charset=utf-8' }));
+    const a = document.createElement('a'); a.href = url; a.download = name;
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 2000);
+    toast('已開始下載；若沒有反應（例如在預覽視窗中），請改用「複製」');
+  } catch { toast('此環境無法下載檔案'); }
+}
+
+/* ---------- 模態框（取代 alert/prompt） ---------- */
+function ask({ title, text, input = false, ok = '確定' }) {
+  return new Promise(resolve => {
+    $('mTitle').textContent = title; $('mText').textContent = text;
+    $('mInput').hidden = !input; $('mInput').value = ''; $('mErr').textContent = '';
+    $('mYes').textContent = ok; $('modal').hidden = false;
+    (input ? $('mInput') : $('mYes')).focus();
+    const done = v => { $('modal').hidden = true; $('mYes').onclick = $('mNo').onclick = $('mInput').onkeydown = null; resolve(v); };
+    $('mYes').onclick = () => done(input ? $('mInput').value : true);
+    $('mNo').onclick = () => done(null);
+    $('mInput').onkeydown = e => { if (e.key === 'Enter') done($('mInput').value); if (e.key === 'Escape') done(null); };
+  });
+}
+
+/* ---------- 新人管理後台（頁尾愛心，或網址加 #admin） ---------- */
+let unlocked = false; try { unlocked = sessionStorage.getItem('rsvp-admin') === '1'; } catch {}
+async function openAdmin() {
+  if (!unlocked) {
+    const pin = await ask({ title: '新人管理後台', text: '請輸入管理密碼', input: true, ok: '進入' });
+    if (pin === null) { if (location.hash === '#admin') history.replaceState(null, '', location.pathname); return; }
+    if (pin !== CONFIG.ADMIN_PIN) { toast('密碼不正確'); return; }
+    unlocked = true; try { sessionStorage.setItem('rsvp-admin', '1'); } catch {}
+  }
+  $('admin').hidden = false; document.body.style.overflow = 'hidden';
+  renderAdmin();
+}
+function closeAdmin() {
+  $('admin').hidden = true; document.body.style.overflow = '';
+  if (location.hash === '#admin') history.replaceState(null, '', location.pathname);
+}
+$('openAdmin').addEventListener('click', openAdmin);
+$('closeAdmin').addEventListener('click', closeAdmin);
+if (location.hash === '#admin') openAdmin();
+window.addEventListener('hashchange', () => { if (location.hash === '#admin') openAdmin(); });
+
+let rows = [];
+const fmt = iso => { const d = new Date(iso); return isNaN(d) ? '' : `${d.getMonth() + 1}/${d.getDate()} ${pad(d.getHours())}:${pad(d.getMinutes())}`; };
+const sum = (a, k) => a.reduce((t, r) => t + (+r[k] || 0), 0);
+const barRows = (items) => {
+  const top = Math.max(1, ...items.map(b => b.n));
+  return items.map(b => `<div class="bar"><span>${b.k}</span><div class="tr"><i style="width:${(b.n / top * 100).toFixed(1)}%"></i></div><span class="n">${b.n} 人</span></div>`).join('');
+};
+
+async function renderAdmin() {
+  $('mode').textContent = CONFIG.GAS_URL
+    ? '正式模式：資料來自 Google 試算表'
+    : '預覽模式：資料只存在這台裝置的瀏覽器。填入 GAS_URL 後才會收到所有賓客的回覆。';
+  try { rows = await loadAll(); } catch { toast('讀取試算表失敗，顯示本機資料'); rows = list; }
+  const yes = rows.filter(r => r.attend === 'yes');
+  const veg = sum(yes.filter(r => r.meal === '素食'), 'guests');
+  $('kPeople').innerHTML = sum(yes, 'guests') + '<small>人</small>';
+  $('kReplies').innerHTML = rows.length + '<small>組</small>';
+  $('kNo').innerHTML = (rows.length - yes.length) + '<small>組</small>';
+  $('kVeg').innerHTML = veg + '<small>人</small>';
+  $('kKids').innerHTML = sum(yes, 'kids') + '<small>張</small>';
+  $('bars').innerHTML = barRows(['男方親友', '女方親友', '共同朋友', '同事'].map(k => ({ k, n: sum(yes.filter(r => r.relation === k), 'guests') })));
+  $('meals').innerHTML = barRows([{ k: '葷食', n: sum(yes.filter(r => r.meal === '葷食'), 'guests') }, { k: '素食', n: veg }]);
+  renderRows();
+}
+
+function renderRows() {
+  const q = $('q').value.trim().toLowerCase();
+  const shown = rows.filter(r => !q || [r.name, r.relation, r.meal, r.message].join(' ').toLowerCase().includes(q))
+    .sort((a, b) => String(b.ts).localeCompare(String(a.ts)));
+  $('empty').hidden = rows.length > 0;
+  $('rows').innerHTML = shown.map(r => {
+    const y = r.attend === 'yes';
+    return `<tr><td>${esc(fmt(r.ts))}</td><td><b>${esc(r.name)}</b></td><td>${esc(r.relation)}</td>
+      <td><span class="tag ${y ? 'y' : 'n'}">${y ? '出席' : '無法到場'}</span></td>
+      <td class="num">${y ? esc(r.guests) : ''}</td><td class="num">${y && +r.kids ? esc(r.kids) : ''}</td>
+      <td>${y && r.meal ? `<span class="tag ${r.meal === '素食' ? 'v' : 'n'}">${esc(r.meal)}</span>` : ''}</td>
+      <td class="msg">${esc(r.message)}</td>
+      <td><button class="del" type="button" data-id="${esc(r.id)}">刪除</button></td></tr>`;
+  }).join('');
+}
+$('q').addEventListener('input', renderRows);
+$('rows').addEventListener('click', async e => {
+  const b = e.target.closest('.del'); if (!b) return;
+  const r = rows.find(x => x.id === b.dataset.id);
+  if (await ask({ title: '刪除這筆回覆？', text: `「${r ? r.name : ''}」的回覆將被移除，無法復原。`, ok: '刪除' })) {
+    await deleteRecord(b.dataset.id); renderAdmin();
+  }
+});
+
+$('demo').addEventListener('click', () => {
+  const now = Date.now(), h = 3600e3;
+  const demo = [
+    ['王小明', '男方親友', 'yes', 4, 1, '葷食', '恭喜牧哲！終於等到這一天'],
+    ['林美華', '女方親友', 'yes', 2, 0, '素食', '乙芹要幸福喔，永遠愛你的閨蜜'],
+    ['陳志豪', '同事', 'no', 0, 0, '', '人在國外無法到場，祝新婚快樂！'],
+    ['張雅婷', '共同朋友', 'yes', 3, 2, '葷食', '大學社團的緣分，替你們開心'],
+    ['李阿姨', '男方親友', 'yes', 6, 0, '葷食', '百年好合'],
+    ['黃建宏', '同事', 'yes', 1, 0, '素食', '']
+  ].map((d, i) => ({ id: 'demo' + i, ts: new Date(now - (i + 1) * 7 * h).toISOString(), name: d[0] + '（示範）', relation: d[1], attend: d[2],
+    guests: d[3], kids: d[4], meal: d[5], message: d[6] }));
+  list = list.filter(r => !String(r.id).startsWith('demo')).concat(demo); saveLocal();
+  if (CONFIG.GAS_URL) toast('示範資料只加在本機，不會寫進試算表');
+  renderAdmin();
+});
+$('clear').addEventListener('click', async () => {
+  if (await ask({ title: '清除全部資料？', text: CONFIG.GAS_URL ? '只會清除這台裝置的本機資料，試算表不受影響。' : '這台裝置上的所有回覆都會被刪除，無法復原。', ok: '清除' })) {
+    list = []; saveLocal(); store.set('rsvp-mine', null); renderAdmin();
+  }
+});
+
+/* ---------- 匯出 CSV（含 UTF-8 BOM，Excel 開啟中文不亂碼） ---------- */
+function toCsv() {
+  const head = ['回覆時間', '姓名', '關係', '出席意願', '出席人數', '兒童椅', '餐點', '祝福留言'];
+  const cell = v => { const s = String(v ?? ''); return /[",\n\r]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; };
+  const body = rows.map(r => [new Date(r.ts).toLocaleString('zh-TW', { hour12: false }), r.name, r.relation,
+    r.attend === 'yes' ? '出席' : '無法到場', r.guests, r.kids, r.meal, r.message].map(cell).join(','));
+  return [head.join(','), ...body].join('\r\n');
+}
+$('csv').addEventListener('click', () => {
+  const d = new Date();
+  download(`賓客回覆_${d.getFullYear()}${pad(d.getMonth() + 1)}${pad(d.getDate())}.csv`, '﻿' + toCsv(), 'text/csv');
+});
+$('copyCsv').addEventListener('click', async () => {
+  try { await navigator.clipboard.writeText(toCsv()); toast('已複製，可直接貼到 Excel 或 Google 試算表'); }
+  catch { toast('無法存取剪貼簿，請改用匯出 CSV'); }
+});
+
+/* ---------- 初始化：若此裝置已回覆過，直接顯示感謝畫面 ---------- */
+renderKids();
+const mine = store.get('rsvp-mine', null);
+if (mine && mine.name) showThanks(mine, true);
+}
+
+/* ===== 背景音樂 ===== */
+{
+  const au=document.getElementById("bgm"), btn=document.getElementById("musBtn"), START=20;
+  let userOff=false, started=false;
+  const sync=()=>{const on=!au.paused;btn.classList.toggle("on",on);btn.setAttribute("aria-pressed",on);btn.setAttribute("aria-label",on?"暫停背景音樂":"播放背景音樂")};
+  const play=()=>{if(!started){try{au.currentTime=START}catch(e){}started=true}au.play().then(sync).catch(sync)};
+  au.addEventListener("loadedmetadata",()=>{btn.hidden=false});
+  au.addEventListener("error",()=>{btn.hidden=true});
+  au.addEventListener("ended",()=>{started=false;sync()});
+  au.addEventListener("pause",sync);au.addEventListener("play",sync);
+  btn.addEventListener("click",e=>{e.stopPropagation();if(au.paused){userOff=false;play()}else{userOff=true;au.pause()}});
+  const first=()=>{if(!userOff&&au.paused&&!started)play();["click","touchend","keydown"].forEach(t=>removeEventListener(t,first,true))};
+  ["click","touchend","keydown"].forEach(t=>addEventListener(t,first,true));
+}
+</script>
+</body>
+</html>
